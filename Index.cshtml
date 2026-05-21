@@ -1,0 +1,86 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Trang chủ-Tin tức";
+}
+
+<div class="container my-4">
+    <nav class="navbar navbar-expand-lg navbar-light bg-light border-bottom mb-4 py-1">
+        <div class="container-fluid">
+            <a class="navbar-brand d-flex align-items-center me-3" href="#">
+                <i class="bi bi-house-door-fill text-secondary fs-5 me-2"></i>
+                <span class="fw-bold text-danger">VnE-GO</span>
+            </a>
+            <div class="collapse navbar-collapse">
+                <ul class="navbar-nav w-100 d-flex justify-content-between text-nowrap fw-semibold small">
+                    <li class="nav-item"><a class="nav-link text-dark" href="#">Thời sự</a></li>
+                    <li class="nav-item"><a class="nav-link text-dark" href="#">Thế giới</a></li>
+                    <li class="nav-item"><a class="nav-link text-dark" href="#">Kinh doanh</a></li>
+                    <li class="nav-item"><a class="nav-link text-dark" href="#">Khoa học công nghệ</a></li>
+                    <li class="nav-item"><a class="nav-link text-dark" href="#">Góc nhìn</a></li>
+                    <li class="nav-item"><a class="nav-link text-dark" href="#">Spotlight</a></li>
+                    <li class="nav-item"><a class="nav-link text-dark" href="#">Bất động sản</a></li>
+                    <li class="nav-item"><a class="nav-link text-dark" href="#">Sức khỏe</a></li>
+                    <li class="nav-item"><a class="nav-link text-dark" href="#">Giải trí</a></li>
+                    <li class="nav-item"><a class="nav-link text-dark" href="#">Thể thao</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="row g-4 pb-4 border-bottom mb-4">
+        <div class="col-md-7">
+            <img src="~/images/ha-noi-view.jpg" class="img-fluid w-100 rounded-1" alt="Trục cảnh quan sông Hồng" />
+        </div>
+        <div class="col-md-5">
+            <h2 class="fw-bold lh-base fs-3 mb-3">
+                <a href="#" class="text-decoration-none text-dark hover-danger">'Ưu tiên tái định cư trước khi triển khai Trục cảnh quan sông Hồng'</a>
+            </h2>
+            <p class="text-secondary fs-6 lh-relaxed">
+                Hà Nội sẽ ưu tiên xây dựng các khu tái định cư trước khi triển khai Trục Đại lộ cảnh quan sông Hồng - dự án hơn 11.400 ha, liên quan khoảng 247.000 dân ven sông, thực hiện giai đoạn 2026-2038.
+            </p>
+            <span class="text-muted small">1h trước</span>
+        </div>
+    </div>
+
+    <div class="row g-4">
+        <div class="col-md-4">
+            <h4 class="fw-bold fs-5 mb-2">
+                <a href="#" class="text-decoration-none text-dark">Hà Nội giải phóng mặt bằng cho hơn 1.400 dự án</a>
+            </h4>
+            <img src="~/images/giai-phong-mat-bang.jpg" class="img-fluid w-100 mb-2 rounded-1" alt="Giải phóng mặt bằng" />
+        </div>
+
+        <div class="col-md-4">
+            <h4 class="fw-bold fs-5 mb-2">
+                <a href="#" class="text-decoration-none text-dark">TP HCM siết kiểm soát người nhập cảnh phòng Ebola</a>
+            </h4>
+            <img src="~/images/kiem-soat-nhap-canh.jpg" class="img-fluid w-100 mb-2 rounded-1" alt="Kiểm soát Ebola" />
+        </div>
+
+        <div class="col-md-4">
+            <div class="p-3 bg-light border-top border-3 border-danger h-100">
+                <span class="text-danger fw-bold d-block mb-1">Góc nhìn</span>
+                <h5 class="fw-bold fs-5 mb-2">
+                    <a href="#" class="text-decoration-none text-dark">'Bóc lột' trên YouTube</a>
+                </h5>
+                <p class="text-secondary small mb-3">
+                    Khi cỗ máy Content ID của YouTube bị trục lợi, nhiều nghệ sỹ...
+                </p>
+                <div class="d-flex align-items-center text-muted small">
+                    <span class="fw-semibold text-dark me-2">Hoàng Hà</span>
+                    <i class="bi bi-chat-left-text me-1"></i> 24
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .hover-danger:hover {
+        color: #a71d2a !important;
+    }
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+</style>
